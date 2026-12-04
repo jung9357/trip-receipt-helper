@@ -5,14 +5,14 @@
 
 ## 내려받기
 
-[Releases](../../releases/latest) 에서 `TripReceipt.exe` 를 받아 실행합니다.
+**[TripReceipt.exe 내려받기](https://github.com/jung9357/trip-receipt-helper/raw/dist/TripReceipt.exe)** 를 눌러 받은 뒤 실행합니다.
 설치 과정은 없습니다. 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면
 **추가 정보 → 실행** 을 누르세요.
 
 ## 업데이트
 
 프로그램 화면 위쪽의 **⬆ 업데이트 확인** 버튼을 누르면
-이 저장소의 최신 릴리스를 확인해 새 버전으로 바꿉니다.
+이 저장소에 올라온 최신 버전을 확인해 새 버전으로 바꿉니다.
 
 ## 참고
 
